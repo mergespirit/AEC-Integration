@@ -1,0 +1,13 @@
+1) The task is to extract metadata from all the elements in the IFC provided.
+2) Create a .Net 8 API project.
+3) The solution should have the following projects - StartUp(Console), Business(class library) and Domain(class library).
+4) The StartUp should have code to call the business layer.
+5) The business layer should have all the logics to extract the metadata and generate a json object based on IFCElement class.
+6) IFCElement class is a custom class which should at least have the name, global id, parent name and parent global id, feel free to add more properties.
+7) The domain layer should have the code to read the IFC file and save the json.
+8) Use the nuget Xbim.Ifc for the metadata extraction from the IFC.
+9) The final submission should include the solution and the extracted json.
+
+Note:
+1) Follow the naming conventions
+2) Compress both projects in zip file for submission

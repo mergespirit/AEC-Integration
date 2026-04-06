@@ -1,0 +1,74 @@
+[
+  {
+    "Name": "BOLT_M20_8.8",
+    "GlobalId": "3e$hd4$oT4xhEU6gW$gNvF",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "WELD_FILLET_6mm",
+    "GlobalId": "1VZ$t9ueb0I9f0fqshf7t6",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "BEAM_W310x60_A992",
+    "GlobalId": "2jwd5fuff2hB1UDYm0A7mK",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "BEAM_W250x40",
+    "GlobalId": "1JRFMRfGr3GePAssVJCZv$",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "COLUMN_W310_A992",
+    "GlobalId": "0E8z_gl0j4482I4ex7jPCF",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "PLATE_10mm_A36",
+    "GlobalId": "2PUMKqXoH9AhZ3nImpCvxW",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "BUILDING",
+    "GlobalId": "0d5859Q3HCXPTSvu3UrYzD",
+    "ParentName": "BUILDING",
+    "ParentGlobalId": "0d5859Q3HCXPTSvu3UrYzD"
+  },
+  {
+    "Name": "LEVEL_1",
+    "GlobalId": "3DgucGnsD7wPlZOuBzlTSj",
+    "ParentName": null,
+    "ParentGlobalId": null
+  },
+  {
+    "Name": "ASSY_BEAM_CONN",
+    "GlobalId": "1ttFvArn56tfoVBiJE$eyx",
+    "ParentName": "ASSY_BEAM_CONN",
+    "ParentGlobalId": "1ttFvArn56tfoVBiJE$eyx"
+  },
+  {
+    "Name": "ASSY_COLUMN_BASE",
+    "GlobalId": "2ZFF3Dvs17yOxHm3ii5auf",
+    "ParentName": "ASSY_COLUMN_BASE",
+    "ParentGlobalId": "2ZFF3Dvs17yOxHm3ii5auf"
+  },
+  {
+    "Name": "ASSY_SECOND_BEAM",
+    "GlobalId": "0YI3DazKP3xBv4XTLWUumw",
+    "ParentName": "ASSY_SECOND_BEAM",
+    "ParentGlobalId": "0YI3DazKP3xBv4XTLWUumw"
+  },
+  {
+    "Name": "SITE",
+    "GlobalId": "2kpiPyNu59JgbC9ad1Tgjc",
+    "ParentName": "SITE",
+    "ParentGlobalId": "2kpiPyNu59JgbC9ad1Tgjc"
+  }
+]
